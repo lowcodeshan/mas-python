@@ -94,11 +94,22 @@ setup_database.bat
 populate_sibs.bat
 ```
 
-### 4. **Configure OpenAI API**
-Edit `config.py` and add your OpenAI API key:
-```python
-OPENAI_API_KEY = "your-api-key-here"
+### 4. **Configure Environment Variables**
+Create a `.env` file in the project root with your configuration:
+
+```bash
+# Copy the example file
+cp env_example.txt .env
+
+# Edit .env with your actual values
+OPENAI_API_KEY=your-actual-openai-api-key
+DB_PASSWORD=your-actual-database-password
 ```
+
+**Required Environment Variables:**
+- `OPENAI_API_KEY`: Your OpenAI API key
+- `DB_PASSWORD`: Your MySQL database password
+- Other variables have sensible defaults
 
 ### 5. **Start Server**
 ```bash

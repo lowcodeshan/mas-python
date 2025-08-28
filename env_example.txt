@@ -1,0 +1,21 @@
+# OpenAI Configuration
+OPENAI_API_KEY=your-openai-api-key-here
+OPENAI_MODEL=gpt-4o
+
+# Database Configuration
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=buysheets
+DB_USER=admin
+DB_PASSWORD=your-database-password-here
+
+# AI Service Configuration
+AI_SERVICE_TYPE=openai
+CONFIDENCE_THRESHOLD=0.0
+FUZZY_MATCH_THRESHOLD=0.8
+LEARNING_ENABLED=True
+MAX_AI_CALLS_PER_FILE=1
+MAX_COLUMNS_PER_AI_CALL=8
+
+# File Processing
+MAX_FILE_SIZE=100
