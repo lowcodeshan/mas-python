@@ -1,0 +1,9 @@
+credential.helper=manager-core
+user.name=lowcodeshan
+user.email=shan@lowcodeminds.com
+core.autocrlf=true
+difftool.sourcetree.cmd='' 
+mergetool.sourcetree.cmd='' 
+mergetool.sourcetree.trustexitcode=false
+mergetool.sourcetree.keepbackup=false
+url.https://github.com/.insteadof=git@github.com:
